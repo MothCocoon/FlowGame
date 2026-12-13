@@ -36,6 +36,10 @@
 			"Enabled": true
 		},
 		{
+			"Name": "FlowAgentToolkit",
+			"Enabled": true
+		},
+		{
 			"Name": "Iris",
 			"Enabled": true
 		},
